@@ -6,6 +6,7 @@ from src.GradeModule.grade import Grade
 def main():
     # Student
     s1 = Student("SV001", "Ngô Thanh Kiên", "kien@example.com")
+    s2 = Student("SV002", "ABC", "abc@gmail.com")
     s1.show_info()
 
     # Class
